@@ -25,4 +25,10 @@ spec:
             configMapKeyRef:
               name: app-config
               key: APP_ENV
-              
+
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 1
+      maxSurge: 1
+      
